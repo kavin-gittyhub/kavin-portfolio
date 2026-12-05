@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import {
   ArrowUpRight, Github, Linkedin, Mail, Phone, MapPin, Download,
   Code2, Cpu, Database, BrainCircuit, Menu, X, ExternalLink,
-  GraduationCap, BriefcaseBusiness, Award, Sparkles, ArrowRight
+  GraduationCap, BriefcaseBusiness, Award, Sparkles, ArrowRight,Monitor,Server
 } from 'lucide-react';
 
 const profile = {
