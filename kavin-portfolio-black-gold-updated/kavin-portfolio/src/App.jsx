@@ -48,7 +48,7 @@ const skills = [
   { title: 'Frontend', items: ['React','HTML', 'CSS'], icon: <Monitor /> },
   { title: 'Backend', items: ['SpringBoot', 'MySQL', 'RestAPIs'], icon: <Server /> },
   { title: 'Core concepts', items: ['Data Structures & Algorithms', 'Object-Oriented Programming', 'DBMS', 'Operating Systems (Basic)'], icon: <Cpu /> },
-  { title: 'Area of interest', items: ['Full Stack Development'], icon: <Sparkles /> },
+  { title: 'Area of interest', items: ['Full Stack Development','AI Machine Learning'], icon: <Sparkles /> },
 ];
 
 const experience = [
