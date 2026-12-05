@@ -45,8 +45,8 @@ function HeartIcon() {
 
 const skills = [
   { title: 'Programming', items: ['Java', 'Python', 'C'], icon: <Code2 /> },
-  { title: 'Frontend', items: ['React','HTML', 'CSS'], icon: <faCode/> },
-  { title: 'Backend', items: ['SpringBoot', 'MySQL', 'RestAPIs'], icon: <faServer /> },
+  { title: 'Frontend', items: ['React','HTML', 'CSS'], icon: <FaLaptopCode/> },
+  { title: 'Backend', items: ['SpringBoot', 'MySQL', 'RestAPIs'], icon: <FaServer /> },
   { title: 'Core concepts', items: ['Data Structures & Algorithms', 'Object-Oriented Programming', 'DBMS', 'Operating Systems (Basic)'], icon: <Cpu /> },
   { title: 'Area of interest', items: ['Full Stack Development'], icon: <Sparkles /> },
 ];
