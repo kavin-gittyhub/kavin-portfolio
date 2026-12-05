@@ -102,7 +102,7 @@ function App() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
-            <div className="eyebrow"><span className="status-dot" /> AVAILABLE FOR OPPORTUNITIES</div>
+            <div className="eyebrow"><span className="status-dot" /> READY FOR OPPORTUNITIES</div>
             <p className="hello">Hello, I'm</p>
             <h1>Kavin <span>K.V.</span></h1>
             <h2>Building ideas into <span className="gradient-text">digital experiences.</span></h2>
