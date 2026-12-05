@@ -33,7 +33,7 @@ const projects = [
     category: 'Computer vision · Driver safety',
     description: 'Built a real-time driver drowsiness detector using Python, OpenCV and facial landmarks on a live webcam feed.',
     details: 'Used Eye Aspect Ratio (EAR) and yawn detection to identify signs of fatigue and trigger instant audio alarms for the driver.',
-    tags: ['Python', 'OpenCV', 'Facial landmarks', 'EAR'],
+    tags: ['Python', 'OpenCV', 'Facial landmarks', 'EAR','MAR'],
     icon: <BrainCircuit size={22} />,
     featured: false,
   },
@@ -45,7 +45,8 @@ function HeartIcon() {
 
 const skills = [
   { title: 'Programming', items: ['Java', 'Python', 'C'], icon: <Code2 /> },
-  { title: 'Database', items: ['MySQL'], icon: <Database /> },
+  { title: 'Frontend', items: ['React','HTML', 'CSS'], icon: <faCode/> },
+  { title: 'Backend', items: ['SpringBoot', 'MySQL', 'RestAPIs'], icon: <faServer /> },
   { title: 'Core concepts', items: ['Data Structures & Algorithms', 'Object-Oriented Programming', 'DBMS', 'Operating Systems (Basic)'], icon: <Cpu /> },
   { title: 'Area of interest', items: ['Full Stack Development'], icon: <Sparkles /> },
 ];
@@ -54,14 +55,12 @@ const experience = [
   {
     company: 'IO Solutions',
     role: 'Data Science Intern',
-    duration: '14 days',
     description: 'Learned machine learning techniques and developed a machine learning model to detect and classify brain tumor disease.',
     index: '01',
   },
   {
     company: 'Code Infinite',
     role: 'Full Stack Development Intern',
-    duration: '16 days',
     description: 'Learned frontend and backend operations and developed a consumer-product website.',
     index: '02',
   },
